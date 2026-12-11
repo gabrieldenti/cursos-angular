@@ -4,7 +4,7 @@
       "id": 1,
       "descricao": "Ir ao supermercado",
       "categoria": "Casa",
-      "statusFinalizado": true,
+      "statusFinalizado": false,
       "prioridade": "Baixa"
     },
     {
@@ -15,17 +15,10 @@
       "prioridade": "Normal"
     },
     {
-      "id": 5,
-      "descricao": "Trocar lâmpada",
+      "id": 7,
+      "descricao": "Teste",
+      "statusFinalizado": true,
       "categoria": "Casa",
-      "statusFinalizado": false,
-      "prioridade": "Alta"
-    },
-    {
-      "id": 6,
-      "descricao": "Ler",
-      "statusFinalizado": false,
-      "categoria": "Estudos",
       "prioridade": "Alta"
     }
   ]
